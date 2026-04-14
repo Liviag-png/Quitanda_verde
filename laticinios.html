@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quitanda Verde - Laticínios</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --verde-escuro: #264653;
+    --verde-claro: #e0fbfc;
+    --amarelo-destaque: #e9c46a;
+    --cor-fundo: #fdfaf5;
+    --texto: #2d3436;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--texto);
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #264653, #2a9d8f);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGxlaXRlJTIwZSUyMHF1ZWlqb3xlbnwwfHwwfHx8MA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.banner h2 {
+    font-size: 2rem;
+    background: rgba(0,0,0,0.4);
+    padding: 15px 25px;
+    border-radius: 15px;
+}
+
+/* TITULO */
+.section-title {
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    color: var(--verde-escuro);
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* PRODUTOS */
+.container {
+    padding: 30px 20px 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.produto {
+    background: #fff;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.25s;
+    position: relative;
+}
+
+.produto:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+/* ETIQUETA */
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--amarelo-destaque);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.produto img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.produto h2 {
+    color: var(--verde-escuro);
+    margin: 10px 0 5px;
+}
+
+.preco {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+/* BOTÃO */
+.btn-add {
+    background: none;
+    border: 2px solid var(--verde-escuro);
+    color: var(--verde-escuro);
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn-add:hover {
+    background: var(--verde-escuro);
+    color: #fff;
+}
+
+/* VOLTAR */
+.voltar {
+    display: block;
+    text-align: center;
+    margin: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--verde-escuro);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--verde-escuro);
+    color: #fff;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🥛 Quitanda Verde</h1>
+    <p>Laticínios frescos • Qualidade garantida</p>
+</header>
+
+<div class="banner">
+    <h2>Direto da fazenda para sua casa 🐄</h2>
+</div>
+
+<h2 class="section-title">Laticínios mais vendidos</h2>
+
+<div class="container">
+
+    <div class="produto">
+        <div class="badge">OFERTA</div>
+        <img src="https://images.unsplash.com/photo-1634141510639-d691d86f47be?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bGVpdGV8ZW58MHx8MHx8fDA%3D" alt="Leite">
+        <h2>Leite</h2>
+        <p class="preco">R$ 4,50/L</p>
+        <button class="btn-add">Adicionar +</button>
+    </div>
+
+    <div class="produto">
+        <img src="https://plus.unsplash.com/premium_photo-1691939610797-aba18030c15f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cXVlaWpvfGVufDB8fDB8fHww" alt="Queijo">
+        <h2>Queijo</h2>
+        <p class="preco">R$ 25,00/kg</p>
+        <button class="btn-add">Adicionar +</button>
+    </div>
+
+    <div class="produto">
+        <div class="badge">OFERTA</div>
+        <img src="https://images.unsplash.com/photo-1571212515416-fef01fc43637?q=80&w=400" alt="Iogurte">
+        <h2>Iogurte</h2>
+        <p class="preco">R$ 6,00/unidade</p>
+        <button class="btn-add">Adicionar +</button>
+    </div>
+
+    <div class="produto">
+        <img src="https://plus.unsplash.com/premium_photo-1700440539073-c769891a9e3f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bWFudGVpZ2F8ZW58MHx8MHx8fDA%3D" alt="Manteiga">
+        <h2>Manteiga</h2>
+        <p class="preco">R$ 8,50/unidade</p>
+        <button class="btn-add">Adicionar +</button>
+    </div>
+
+
+
+    <div class="produto">
+        <img src="https://media.istockphoto.com/id/133902151/pt/foto/queijo-creme.webp?a=1&b=1&s=612x612&w=0&k=20&c=2Kj26p7VhMLTCSe1pySriB2V9q9-EtTxJ30VTNWAqaI=" alt="Manteiga">
+        <h2> Requeijão</h2>
+        <p class="preco">R$ 14,50/unidade</p>
+        <button class="btn-add">Adicionar +</button>
+    </div>
+
+
+
+
+
+
+    
+</div>
+
+<footer>
+    <p>© 2026 Quitanda Verde - Fresco • Natural • Saudável</p>
+</footer>
+
+</body>
+</html>

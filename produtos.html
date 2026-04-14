@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quitanda Verde</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f7f5;
+      color: #2e3d2f;
+    }
+
+    header {
+      background: #1f3d2b;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      opacity: 0.8;
+      margin-top: 8px;
+    }
+
+    .container {
+      padding: 40px 8%;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      color: #3a7d44;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background: #3a7d44;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #2f6336;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1f3d2b;
+      color: white;
+      margin-top: 40px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+    
+/* Categorias */
+.categories {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 0;
+}
+
+.category-item {
+    text-align: center;
+    cursor: pointer;
+}
+
+.category-item .icon {
+    font-size: 2.5rem;
+    background: #fff;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.category-item:hover .icon {
+    background: var(--verde-claro);
+    transform: translateY(-5px);
+}
+
+/* Produtos */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--verde-escuro);
+    font-family: 'Montserrat', sans-serif;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding-bottom: 60px;
+}
+
+.product-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+}
+
+.product-img {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-weight: bold;
+    color: var(--verde-escuro);
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.btn-add {
+    background: none;
+    border: 2px solid var(--verde-escuro);
+    color: var(--verde-escuro);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-add:hover {
+    background: var(--verde-escuro);
+    color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Quitanda Verde</h1>
+  <p>Frescor, qualidade e natureza direto pra você</p>
+</header>
+
+
+
+
+<section id="produtos" class="container">
+    <h2 class="section-title">Nossos Produtos</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?q=80&w=300&h=200&auto=format&fit=crop');"></div>
+            <h3>Repolho  Italiano</h3>
+            <p class="price">R$ 8,90 / kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=300&h=200&auto=format&fit=crop');"></div>
+            <h3>Mix de Folhas</h3>
+            <p class="price">R$ 5,50 / un</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/1494763483/pt/foto/banana-concept.jpg?s=2048x2048&w=is&k=20&c=PG6tyJfHoAyuCvNTkFev1FNzWOXlAbxlJxMF60VN_68=');"></div>
+            <h3>Banana Prata</h3>
+            <p class="price">R$ 6,20 / kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/2161232219/pt/foto/senior-fruit-grower-collecting-apples-in-orchard.webp?a=1&b=1&s=612x612&w=0&k=20&c=Buz6ITO2JrQ_FRHJiFNFDdG4L5xS5b1PMLhcis9pB5I=');"></div>
+            <h3>Maça Francesa</h3>
+            <p class="price">R$ 14,90 / kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/530827430/pt/foto/fatias-de-melancia-num-fundo-de-madeira.jpg?s=612x612&w=0&k=20&c=ZaCktGh5EOj7KN05njMe41FVJeYsGIDW_08MGUJPPVE=');"></div>
+            <h3>Melancia </h3>
+            <p class="price">R$ 11,50 / un</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/1132942631/pt/foto/white-grape.jpg?s=612x612&w=0&k=20&c=UIAA11dWJfFQYDWkk0WQzGctNXV9hhta7pIqMXCmRiA=');"></div>
+            <h3>Uva verde Tailandesa</h3>
+            <p class="price">R$ 13,20 / kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/2230284728/pt/foto/gardener-harvesting-fresh-lettuce-in-a-hydroponic-greenhouse-with-precision.jpg?s=612x612&w=0&k=20&c=pat9ERePKRukMYsXIBheqMAENZr0sJ3q7FmLXOg74qg=');"></div>
+            <h3>Alface </h3>
+            <p class="price">R$ 8,90 / kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/2155075324/pt/foto/cucumber-farm-greenhouse-small-business-manager.jpg?s=612x612&w=0&k=20&c=XW0HnGgUHMJUwi03r9wQkls3JV1grzmse982hjL6Jbk=');"></div>
+            <h3>Mix de Folhas</h3>
+            <p class="price">R$ 5,50 / un</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/1132942631/pt/foto/white-grape.jpg?s=612x612&w=0&k=20&c=UIAA11dWJfFQYDWkk0WQzGctNXV9hhta7pIqMXCmRiA=');"></div>
+            <h3>Uva verde  </h3>
+            <p class="price">R$ 13,20 / kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://plus.unsplash.com/premium_photo-1674382739482-5d36b98d653a?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D ');"></div>
+            <h3>Kiwi</h3>
+            <p class="price">R$ 5,00/kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D ');"></div>
+            <h3>Banana</h3>
+            <p class="price">R$ 3,50/kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1532704868953-d85f24176d73?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D ');"></div>
+            <h3>Pesêgo</h3>
+            <p class="price">R$ 4,00/kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/1404662522/pt/foto/sliced-oranges-fruit-near-denim-textile-on-wooden-board-orange-juicy-fruit-citrus-minimal.webp?a=1&b=1&s=612x612&w=0&k=20&c=_jwLDCeaDy0KuOzxyJUHJpgOB8QK1QcVXGrpmJAc5t0= ');"></div>
+            <h3>Laranja</h3>
+            <p class="price">R$ 6,50/unidade</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1591271300850-22d6784e0a7f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fG1vcmFuZ298ZW58MHx8MHx8fDA%3D ');"></div>
+            <h3>Morango</h3>
+            <p class="price">R$ 4,50/kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1655558131462-34cf4967883c?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D ');"></div>
+            <h3>Melão</h3>
+            <p class="price">R$ 4,50/kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1550828520-4cb496926fc9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8YWJhY2F4aXxlbnwwfHwwfHx8MA%3D%3D  ');"></div>
+            <h3>Abacaxi</h3>
+            <p class="price">R$ 4,50/kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/463651383/pt/foto/mangas-composi%C3%A7%C3%A3o.webp?a=1&b=1&s=612x612&w=0&k=20&c=KEWVkOeVWfmLZvd0Cx7QifkD1iyNh2c86CZuGRVBlaE= ');"></div>
+            <h3>Manga</h3>
+            <p class="price">R$ 8,00/kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+        <div class="product-card">
+            <div class="product-img" style="background-image: url('https://media.istockphoto.com/id/1224636159/pt/foto/closeup-of-a-red-guava-cut-in-half-in-the-background-several-guavas-and-green-leaf.webp?a=1&b=1&s=612x612&w=0&k=20&c=xTK6kGNSmEn7YyyPFSOccJ68XkDdKPik68-jzyZ5peE= ');"></div>
+            <h3>Goiaba</h3>
+            <p class="price">R$ 8,00/kg</p>
+            <button class="btn-add">Adicionar +</button>
+        </div>
+
+
+
+
+
+
+
+
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+<footer>
+  <p>© 2026 Quitanda Verde • Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
